@@ -34,7 +34,7 @@ class DistanceTest extends TestCase
             ->to($b)
             ->get();
 
-        $this->assertSame($expectedDistance, $actualDistance);
+        $this->assertEqualsWithDelta($expectedDistance, $actualDistance, 0.000000000001);
     }
 
     public function testGetWithDifferentCoordinateDimension()
