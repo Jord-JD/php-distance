@@ -1,13 +1,13 @@
 <?php
 
-namespace DivineOmega\Distance\Types;
+namespace JordJD\Distance\Types;
 
-use DivineOmega\Distance\Interfaces\TypeInterface;
-use DivineOmega\Distance\Point;
+use JordJD\Distance\Interfaces\TypeInterface;
+use JordJD\Distance\Point;
 
 /**
  * Class Euclidean
- * @package DivineOmega\Distance\Types
+ * @package JordJD\Distance\Types
  */
 class EuclideanSquare implements TypeInterface
 {

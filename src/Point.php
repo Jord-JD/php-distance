@@ -1,10 +1,10 @@
 <?php
 
-namespace DivineOmega\Distance;
+namespace JordJD\Distance;
 
 /**
  * Class Point
- * @package DivineOmega\Distance
+ * @package JordJD\Distance
  */
 class Point
 {

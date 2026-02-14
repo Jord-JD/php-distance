@@ -17,12 +17,12 @@
   },
   "autoload": {
     "psr-4": {
-      "DivineOmega\\Distance\\": "src/"
+      "JordJD\\Distance\\": "src/"
     }
   },
   "autoload-dev": {
     "psr-4": {
-      "DivineOmega\\Distance\\Tests\\": "tests/"
+      "JordJD\\Distance\\Tests\\": "tests/"
     }
   },
   "replace": {

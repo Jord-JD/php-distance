@@ -1,8 +1,8 @@
 <?php
 
-namespace DivineOmega\Distance\Tests;
+namespace JordJD\Distance\Tests;
 
-use DivineOmega\Distance\Point;
+use JordJD\Distance\Point;
 use PHPUnit\Framework\TestCase;
 
 class PointTest extends TestCase

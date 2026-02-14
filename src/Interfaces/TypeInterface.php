@@ -1,12 +1,12 @@
 <?php
 
-namespace DivineOmega\Distance\Interfaces;
+namespace JordJD\Distance\Interfaces;
 
-use DivineOmega\Distance\Point;
+use JordJD\Distance\Point;
 
 /**
  * Interface TypeInterface
- * @package DivineOmega\Distance\Interfaces
+ * @package JordJD\Distance\Interfaces
  */
 interface TypeInterface
 {

@@ -1,12 +1,12 @@
 <?php
 
-namespace DivineOmega\Distance\Tests;
+namespace JordJD\Distance\Tests;
 
-use DivineOmega\Distance\Distance;
-use DivineOmega\Distance\Point;
-use DivineOmega\Distance\Types\Euclidean;
-use DivineOmega\Distance\Types\EuclideanSquare;
-use DivineOmega\Distance\Types\Haversine;
+use JordJD\Distance\Distance;
+use JordJD\Distance\Point;
+use JordJD\Distance\Types\Euclidean;
+use JordJD\Distance\Types\EuclideanSquare;
+use JordJD\Distance\Types\Haversine;
 use PHPUnit\Framework\TestCase;
 
 class DistanceTest extends TestCase

@@ -2,9 +2,9 @@
 
 require_once __DIR__.'/vendor/autoload.php';
 
-use DivineOmega\Distance\Point;
-use DivineOmega\Distance\Distance;
-use DivineOmega\Distance\Types\Haversine;
+use JordJD\Distance\Point;
+use JordJD\Distance\Distance;
+use JordJD\Distance\Types\Haversine;
 
 $a = new Point(41.8350, 12.470);
 $b = new Point(41.9133741000, 12.5203944000);

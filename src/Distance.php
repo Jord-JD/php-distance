@@ -1,13 +1,13 @@
 <?php
 
-namespace DivineOmega\Distance;
+namespace JordJD\Distance;
 
-use DivineOmega\Distance\Interfaces\TypeInterface;
-use DivineOmega\Distance\Types\Euclidean;
+use JordJD\Distance\Interfaces\TypeInterface;
+use JordJD\Distance\Types\Euclidean;
 
 /**
  * Class Distance
- * @package DivineOmega\Distance
+ * @package JordJD\Distance
  */
 class Distance
 {
