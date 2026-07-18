@@ -1,6 +1,6 @@
 # PHP Distance
 
-[![Build Status](https://travis-ci.org/Jord-JD/php-distance.svg?branch=master)](https://travis-ci.org/Jord-JD/php-distance)
+[![Tests](https://github.com/Jord-JD/php-distance/actions/workflows/tests.yml/badge.svg)](https://github.com/Jord-JD/php-distance/actions/workflows/tests.yml)
 [![Coverage Status](https://coveralls.io/repos/github/Jord-JD/php-distance/badge.svg?branch=master)](https://coveralls.io/github/Jord-JD/php-distance?branch=master)
 [![Packagist](https://img.shields.io/packagist/dt/jord-jd/php-distance.svg)](https://packagist.org/packages/jord-jd/php-distance/stats)
 
@@ -27,6 +27,8 @@ $c = new Point($x3, $y3, $z3); # Infinite dimensions supported by some distance 
 
 $distanceType = new Euclidean();
 $distanceType = new EuclideanSquare();
+$distanceType = new Manhattan();
+$distanceType = new Chebyshev();
 $distanceType = new Haversine();	# For GPS coordinates (latitude and longitude)
 
 $distance = (new Distance())
